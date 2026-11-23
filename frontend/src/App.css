@@ -1,0 +1,553 @@
+/* ==========================================================================
+   Hadir — Biometric Student Attendance Hero Stylesheet
+   Theme: Pure Black Background (#000000), White Headline (#FFFFFF),
+   Highlight Orange (#FF9845), Light Gray Subtitle (#A6ADB9),
+   Crisp White Brackets (#FFFFFF), Orange Duotone Portraits
+   ========================================================================== */
+
+:root {
+  --bg-black: #000000;
+  --bg-card: #0A0A0C;
+  --text-white: #FFFFFF;
+  --text-light-gray: #A6ADB9;
+  --text-muted: #6B7280;
+  --orange-accent: #FF9845;
+  --orange-primary: #FF7A00;
+  --orange-glow: rgba(255, 152, 69, 0.22);
+  --bracket-white: #FFFFFF;
+  --scene-black: #000000;
+  --charcoal-border: rgba(255, 255, 255, 0.08);
+  --charcoal-border-hover: rgba(255, 255, 255, 0.18);
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   Layout Wrapper
+   ========================================== */
+.hadir-app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-black);
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(255, 152, 69, 0.04) 0px, transparent 45%),
+    radial-gradient(at 100% 100%, rgba(255, 122, 0, 0.03) 0px, transparent 50%);
+}
+
+/* ==========================================
+   Minimalist Navigation Header
+   ========================================== */
+.hadir-navbar {
+  width: 100%;
+  padding: 1.25rem 2.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--charcoal-border);
+}
+
+.hadir-nav-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hadir-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hadir-logo-mark {
+  width: 28px;
+  height: 28px;
+  background: #0D0F14;
+  border: 1px solid var(--charcoal-border);
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hadir-logo-bracket-l {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  bottom: 5px;
+  width: 3px;
+  border-left: 1.5px solid #FFFFFF;
+  border-top: 1.5px solid #FFFFFF;
+  border-bottom: 1.5px solid #FFFFFF;
+}
+
+.hadir-logo-bracket-r {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  bottom: 5px;
+  width: 3px;
+  border-right: 1.5px solid #FFFFFF;
+  border-top: 1.5px solid #FFFFFF;
+  border-bottom: 1.5px solid #FFFFFF;
+}
+
+.hadir-logo-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--orange-accent);
+  box-shadow: 0 0 6px var(--orange-accent);
+}
+
+.hadir-brand-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-white);
+}
+
+.hadir-version-tag {
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 152, 69, 0.3);
+  background-color: rgba(255, 152, 69, 0.08);
+  color: var(--orange-accent);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.hadir-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.hadir-nav-links .nav-link {
+  font-size: 0.88rem;
+  font-weight: 450;
+  color: var(--text-light-gray);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.hadir-nav-links .nav-link:hover {
+  color: var(--text-white);
+}
+
+/* Minimalist Nav Actions */
+.hadir-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.hadir-nav-btn-ghost {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-light-gray);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.hadir-nav-btn-ghost:hover {
+  color: var(--text-white);
+}
+
+.hadir-nav-btn-minimal {
+  padding: 0.45rem 1rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-white);
+  background: transparent;
+  border: 1px solid var(--charcoal-border);
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hadir-nav-btn-minimal:hover {
+  border-color: var(--orange-accent);
+  color: var(--orange-accent);
+  background: rgba(255, 152, 69, 0.05);
+}
+
+/* ==========================================
+   Hero Section
+   ========================================== */
+.hadir-hero-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 3.5rem 2rem 5rem;
+  background-color: var(--bg-black);
+}
+
+.hadir-hero-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 5rem;
+}
+
+/* ==========================================
+   Left Column: Animated Scene
+   (Seamlessly integrated directly into the black canvas)
+   ========================================== */
+.hadir-hero-scene-column {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hadir-hero-scene {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1 / 1;
+  min-height: 420px;
+  background-color: #000000;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* Duotone Portrait */
+.hadir-duotone-portrait {
+  filter: contrast(1.12) brightness(1.02) saturate(1.2);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Focus Brackets Styling: 4 Thin White L-shaped Corners */
+.corner-l {
+  box-sizing: border-box;
+  transition: all 0.15s ease-out;
+}
+
+.hadir-focus-brackets-container.is-locked .corner-l {
+  border-color: #FFFFFF !important;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.95)) !important;
+}
+
+/* ==========================================
+   Right Column: Hero Text
+   ========================================== */
+.hadir-hero-content-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.hadir-hero-text-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+/* Eyebrow Badge */
+.hadir-eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: fit-content;
+  padding: 0.3rem 0.85rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--charcoal-border);
+  border-radius: 999px;
+}
+
+.hadir-pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--orange-accent);
+  box-shadow: 0 0 6px var(--orange-accent);
+  animation: hadir-pulse 2s infinite ease-in-out;
+}
+
+@keyframes hadir-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 2px rgba(255, 152, 69, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(255, 152, 69, 0.05);
+  }
+}
+
+.hadir-eyebrow-text {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-light-gray);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Headline in White with Orange Highlight */
+.hadir-hero-headline {
+  font-size: 3.75rem;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  color: var(--text-white);
+}
+
+.hadir-highlight-orange {
+  color: var(--orange-accent);
+}
+
+/* Subtitle in Light Gray */
+.hadir-hero-subtitle {
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-light-gray);
+  max-width: 520px;
+}
+
+/* Minimalist Action Buttons */
+.hadir-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.25rem;
+}
+
+.hadir-btn-minimal-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.4rem;
+  background-color: transparent;
+  color: var(--text-white);
+  border: 1px solid var(--orange-accent);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hadir-btn-minimal-primary:hover {
+  background-color: var(--orange-accent);
+  color: #000000;
+  box-shadow: 0 0 18px var(--orange-glow);
+  transform: translateY(-1px);
+}
+
+.hadir-btn-minimal-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.35rem;
+  background-color: transparent;
+  color: var(--text-light-gray);
+  border: 1px solid var(--charcoal-border);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hadir-btn-minimal-secondary:hover {
+  border-color: var(--charcoal-border-hover);
+  color: var(--text-white);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* Minimalist Metrics Strip */
+.hadir-hero-metrics {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.1rem 1.4rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--charcoal-border);
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.hadir-metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hadir-metric-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-white);
+}
+
+.hadir-metric-label {
+  font-size: 0.74rem;
+  font-weight: 450;
+  color: var(--text-muted);
+}
+
+.hadir-metric-divider {
+  width: 1px;
+  height: 28px;
+  background-color: var(--charcoal-border);
+}
+
+/* Trust Strip */
+.hadir-trust-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 0.15rem;
+}
+
+.hadir-trust-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.hadir-avatar-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--bg-black);
+  margin-right: -3px;
+}
+
+.dot-1 { background-color: var(--orange-accent); }
+.dot-2 { background-color: #FFFFFF; }
+.dot-3 { background-color: #00E676; }
+
+.hadir-trust-text {
+  font-size: 0.82rem;
+  font-weight: 450;
+  color: var(--text-muted);
+}
+
+/* ==========================================
+   Responsive Breakpoints
+   "On mobile, stack the scene above the headline."
+   ========================================== */
+@media (max-width: 960px) {
+  .hadir-hero-container {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .hadir-hero-scene-column {
+    order: 1; /* Stack scene above headline */
+    width: 100%;
+  }
+
+  .hadir-hero-content-column {
+    order: 2; /* Headline and text below scene */
+    width: 100%;
+  }
+
+  .hadir-hero-headline {
+    font-size: 2.85rem;
+  }
+
+  .hadir-hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .hadir-nav-links {
+    display: none;
+  }
+
+  .hadir-hero-metrics {
+    width: 100%;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 540px) {
+  .hadir-hero-section {
+    padding: 1.5rem 1.25rem 3.5rem;
+  }
+
+  .hadir-hero-headline {
+    font-size: 2.25rem;
+  }
+
+  .hadir-hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hadir-btn-minimal-primary,
+  .hadir-btn-minimal-secondary {
+    justify-content: center;
+  }
+
+  .hadir-hero-metrics {
+    gap: 0.85rem;
+    padding: 1rem 0.85rem;
+  }
+
+  .hadir-metric-value {
+    font-size: 1.2rem;
+  }
+
+  .hadir-metric-label {
+    font-size: 0.72rem;
+  }
+}
+
+/* ==========================================
+   Reduced Motion Mode
+   ========================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hadir-pulse-dot {
+    animation: none !important;
+  }
+
+  .hud-scanner-bar {
+    display: none !important;
+  }
+}
