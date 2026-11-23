@@ -198,6 +198,7 @@ export const HeroScene: React.FC = () => {
         backgroundColor: '#000000',
         overflow: 'hidden',
         display: 'flex',
+        borderRadius: '10px',
         alignItems: 'center',
         justifyContent: 'center',
         userSelect: 'none'

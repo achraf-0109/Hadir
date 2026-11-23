@@ -11,7 +11,7 @@ export const HeroText: React.FC = () => {
 
       {/* Main Headline with key word highlighted in #FF9845 */}
       <h1 className="hadir-hero-headline">
-        Attendance in a <span className="hadir-highlight-orange">glance</span>.
+        Attendance in a <span className="hadir-highlight-orange">Glance</span>.
       </h1>
 
       {/* Subtitle in light gray */}

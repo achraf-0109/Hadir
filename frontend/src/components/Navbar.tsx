@@ -1,4 +1,5 @@
 import React from 'react';
+import Logo from "../assets/logo.png";
 
 export const Navbar: React.FC = () => {
   return (
@@ -6,13 +7,7 @@ export const Navbar: React.FC = () => {
       <div className="hadir-nav-container">
         {/* Brand Logo */}
         <div className="hadir-logo-wrap">
-          <div className="hadir-logo-mark">
-            <span className="hadir-logo-bracket-l"></span>
-            <span className="hadir-logo-dot"></span>
-            <span className="hadir-logo-bracket-r"></span>
-          </div>
-          <span className="hadir-brand-name">Hadir</span>
-          <span className="hadir-version-tag">AI</span>
+          <img src={Logo} alt="Hadir" style={{ height: 40, width: "auto" }} />
         </div>
 
         {/* Navigation Links */}

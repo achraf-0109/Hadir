@@ -66,3 +66,13 @@ export interface TimelineState {
   /** Whether reduced-motion is requested */
   isReducedMotion: boolean;
 }
+
+export interface Testimonial {
+  id: string;
+  name: string;
+  department: string;
+  avatar: string;
+  rating: number; // 1 to 5
+  quote: string;
+  isDemo?: boolean;
+}
