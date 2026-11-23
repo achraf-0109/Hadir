@@ -177,8 +177,9 @@ export const HeroScene: React.FC = () => {
     };
   }, [dimensions, timelineState.elapsedMs]);
 
-  // Portrait size inside the scene
-  const portraitSize = Math.min(dimensions.width, dimensions.height) * 0.62;
+  // Portrait size inside the scene — kept at 50% so every student's portrait
+  // fits fully within the scene bounds regardless of face offset within the image.
+  const portraitSize = Math.min(dimensions.width, dimensions.height) * 0.50;
 
   // Position portrait using configurable faceCenter
   const portraitLeft = targetFaceScenePos.x - currentStudent.faceCenter.x * portraitSize;
@@ -203,7 +204,7 @@ export const HeroScene: React.FC = () => {
       }}
       aria-label="Interactive Face Recognition Attendance Scene"
     >
-      {/* Student Portrait Layer */}
+      {/* Student Portrait Layer — invisible until smoke opens */}
       <div
         className="hadir-portrait-container"
         style={{
@@ -214,6 +215,7 @@ export const HeroScene: React.FC = () => {
           height: `${portraitSize}px`,
           transform: `scale(${timelineState.portraitScale})`,
           transformOrigin: `${currentStudent.faceCenter.x * 100}% ${currentStudent.faceCenter.y * 100}%`,
+          opacity: isReducedMotion ? 1 : timelineState.apertureProgress,
           transition: isReducedMotion ? 'none' : 'transform 0.25s ease-out',
           zIndex: 5,
           pointerEvents: 'none'

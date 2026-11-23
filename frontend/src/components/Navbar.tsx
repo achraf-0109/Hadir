@@ -17,14 +17,12 @@ export const Navbar: React.FC = () => {
 
         {/* Navigation Links */}
         <nav className="hadir-nav-links">
-          <a href="#how-it-works" className="nav-link">Platform</a>
-          <a href="#accuracy" className="nav-link">Accuracy</a>
-          <a href="#institutions" className="nav-link">Campuses</a>
+          <a href="#how-it-works" className="nav-link">Home</a>
+          <a href="#accuracy" className="nav-link">Scan</a>
         </nav>
 
         {/* Minimalist Action Buttons */}
         <div className="hadir-nav-actions">
-          <button className="hadir-nav-btn-ghost">Sign In</button>
           <button className="hadir-nav-btn-minimal">Book Demo</button>
         </div>
       </div>

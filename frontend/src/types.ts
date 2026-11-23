@@ -25,7 +25,7 @@ export interface StudentProfile {
   statusText: string;
 }
 
-export type ScenePositionId = 'upper-left' | 'center-right' | 'lower-center';
+export type ScenePositionId = 'upper-left' | 'center-right' | 'lower-center' | 'upper-right' | 'center-left' | 'center-mid';
 
 export interface ScenePositionPreset {
   id: ScenePositionId;
