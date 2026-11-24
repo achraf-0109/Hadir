@@ -15,7 +15,7 @@ import prof8 from '../assets/testimonials/prof8.jpg';
 export const DEMO_TESTIMONIALS: Testimonial[] = [
   {
     id: 't-1',
-    name: 'Dr. Yasmine Kadiri',
+    name: 'Dr. Kacem Kadiri',
     department: 'Professor of Software Engineering',
     avatar: prof1,
     rating: 5,
@@ -55,7 +55,7 @@ export const DEMO_TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't-5',
-    name: 'Dr. Nour El Idrissi',
+    name: 'Dr. Zayd El Idrissi',
     department: 'Faculty of Cybersecurity',
     avatar: prof5,
     rating: 5,
@@ -75,7 +75,7 @@ export const DEMO_TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't-7',
-    name: 'Dr. Hiba Alami',
+    name: 'Dr. Salah Alami',
     department: 'Lecturer in Robotics & Automation',
     avatar: prof7,
     rating: 4,
@@ -85,7 +85,7 @@ export const DEMO_TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't-8',
-    name: 'Prof. Anas Berrada',
+    name: 'Prof. Said Hraoui',
     department: 'Chair of Information Systems',
     avatar: prof8,
     rating: 5,
@@ -109,7 +109,7 @@ export function buildColumnSequence(
   const n = items.length;
   // Rotate items by offset so each column starts at a distinct card
   const rotated = items.map((_, i) => items[(i + offset) % n]);
-  
+
   let sequence = [...rotated];
   while (sequence.length < minLength) {
     sequence = [...sequence, ...rotated];

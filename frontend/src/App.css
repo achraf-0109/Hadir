@@ -388,9 +388,9 @@ body {
 }
 
 .hadir-btn-minimal-secondary:hover {
-  border-color: var(--charcoal-border-hover);
+  border-color: #FFFFFF;
   color: var(--text-white);
-  background-color: rgba(255, 255, 255, 0.04);
+  background-color: rgba(255, 249, 249, 0.04);
 }
 
 /* Minimalist Metrics Strip */
@@ -562,6 +562,182 @@ body {
 
   .hud-scanner-bar {
     display: none !important;
+  }
+}
+
+/* ==========================================================================
+   About Section
+   Theme: Pure Black (#000000), Orange Accent (#FF9845)
+   Headline: Start class without the roll call.
+   Text on left, Hadir-Unrolling scroll on right sitting directly on black bg.
+   ========================================================================== */
+
+.hadir-about-section {
+  width: 100%;
+  padding: 6.5rem 2.5rem 0;
+  background-color: var(--bg-black);
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--charcoal-border);
+}
+
+.hadir-about-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+/* Left Column: Text Content */
+.hadir-about-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 7rem;
+  padding-bottom: 5.5rem;
+  z-index: 2;
+}
+
+.hadir-about-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  background: rgba(255, 152, 69, 0.08);
+  border: 1px solid rgba(255, 152, 69, 0.28);
+  color: var(--orange-accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.25rem;
+  width: fit-content;
+}
+
+.hadir-about-title {
+  font-size: 3.1rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  color: var(--text-white);
+  margin-bottom: 1.5rem;
+}
+
+.hadir-about-description {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text-light-gray);
+  max-width: 530px;
+  margin-bottom: 2rem;
+}
+
+.hadir-about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 530px;
+}
+
+.hadir-about-highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-white);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.hadir-about-check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 152, 69, 0.15);
+  border: 1px solid rgba(255, 152, 69, 0.35);
+  color: var(--orange-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Right Column: Scroll Animation Media */
+.hadir-about-media {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+}
+
+.hadir-about-scroll-img {
+  width: 100%;
+  max-width: 490px;
+  height: auto;
+  display: block;
+  /* Wooden clamp stays fully visible at the top,
+     while paper runs past the bottom edge of the section */
+  margin-bottom: -75px;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.8));
+  user-select: none;
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 960px) {
+  .hadir-about-section {
+    padding: 5rem 2rem 0;
+  }
+
+  .hadir-about-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hadir-about-text {
+    padding-bottom: 0;
+    max-width: 100%;
+  }
+
+  .hadir-about-title {
+    font-size: 2.4rem;
+  }
+
+  .hadir-about-description {
+    max-width: 100%;
+    font-size: 1.05rem;
+  }
+
+  .hadir-about-media {
+    justify-content: center;
+  }
+
+  .hadir-about-scroll-img {
+    max-width: 420px;
+    margin-bottom: -50px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hadir-about-section {
+    padding: 4rem 1.25rem 0;
+  }
+
+  .hadir-about-title {
+    font-size: 2rem;
+  }
+
+  .hadir-about-description {
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+
+  .hadir-about-scroll-img {
+    max-width: 340px;
+    margin-bottom: -35px;
   }
 }
 

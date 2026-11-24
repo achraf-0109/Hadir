@@ -27,7 +27,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({ testimonial, i
             <span className="hadir-testimonial-dept">{testimonial.department}</span>
           </div>
         </div>
-        <StarRating rating={testimonial.rating} />
+
       </div>
 
       <blockquote className="hadir-testimonial-quote">
@@ -35,12 +35,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({ testimonial, i
       </blockquote>
 
       {testimonial.isDemo && (
-        <div className="hadir-testimonial-footer">
-          <span className="hadir-testimonial-demo-tag">
-            <span className="hadir-testimonial-demo-dot" aria-hidden="true" />
-            Verified Check-in
-          </span>
-        </div>
+        <StarRating rating={testimonial.rating} />
       )}
     </article>
   );
