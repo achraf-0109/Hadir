@@ -1,0 +1,8 @@
+﻿venv/
+test_dl/
+__pycache__/
+*.pyc
+reports
+.env
+reports/liveness_log.csv
+credentials/google-credentials.json
